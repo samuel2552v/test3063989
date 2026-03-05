@@ -1,4 +1,7 @@
 import os
+from saludo import saludo
+from despedida import despedida
+from trabajo import trabajo
 
 def limpiar():
     os.system("cls")
